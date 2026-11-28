@@ -191,7 +191,14 @@ ON CONFLICT (sajt, dag, kalla, sokvag) DO UPDATE SET n = n + 1`;
  * Vad en förfrågan ska räknas som, eller null. Ren funktion, så att den går
  * att testa utan databas.
  */
+/**
+ * Kontrollen i spec 006 hämtar sajter som varje bot. De hämtningarna har
+ * den här headern och räknas aldrig, så att en kontroll inte syns som besök.
+ */
+export const KONTROLL_HEADER = "x-getseeneverywhere-kontroll";
+
 export function vadRaknas(request, kanda) {
+  if (request.headers.has(KONTROLL_HEADER)) return null;
   const url = new URL(request.url);
   const sokvag = normalizePath(url.pathname, kanda);
   const agent = classifyAgent(request.headers.get("user-agent"));
