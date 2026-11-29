@@ -1,4 +1,4 @@
-// Kopia av erikjnordberg/getseeneverywhere paket/botlogg/agents.mjs, 2026-11-28. Ändra där och kopiera hit, aldrig tvärtom.
+// Kopia av erikjnordberg/getseeneverywhere paket/botlogg/agents.mjs, 2026-11-29. Ändra där och kopiera hit, aldrig tvärtom.
 /**
  * Botloggen för statiska sajter på Cloudflare Pages (spec 005). Vilka
  * AI-tjänster som hämtar sidorna, och hur många besök som kommer via en länk
@@ -228,9 +228,50 @@ export async function skriv(db, sajt, rakning) {
   }
 }
 
+// --- Till tjänsten (spec 006) -----------------------------------------------
+
+export const TJANST_RAD = "https://getseeneverywhere.pages.dev/api/rad";
+
+/**
+ * Fälten tjänsten klassar, med samma sökväg som botloggen räknade. Bara
+ * refererns domän skickas, aldrig hela adressen, och ingen IP.
+ */
+export function radTillTjansten(request, rakning) {
+  const url = new URL(request.url);
+  let referer = null;
+  try {
+    const r = request.headers.get("referer");
+    if (r) referer = new URL(r).hostname;
+  } catch {
+    // En referer som inte är en adress skickas inte.
+  }
+  return {
+    sokvag: rakning.sokvag,
+    ua: request.headers.get("user-agent"),
+    referer,
+    utm_source: url.searchParams.get("utm_source"),
+    utm_medium: url.searchParams.get("utm_medium"),
+    dest: request.headers.get("sec-fetch-dest"),
+  };
+}
+
+/** Skickar raden till tjänsten. Kastar aldrig, och sidan väntar aldrig på den. */
+export async function skickaTillTjansten(nyckel, rad, fetchFn = fetch) {
+  try {
+    await fetchFn(TJANST_RAD, {
+      method: "POST",
+      headers: { authorization: `Bearer ${nyckel}`, "content-type": "application/json" },
+      body: JSON.stringify(rad),
+    });
+  } catch (err) {
+    console.error("botlogg, tjänsten:", err?.message ?? err);
+  }
+}
+
 /**
  * Hela middlewaret, så att sajternas functions/_middleware.js bara behöver
- * skicka in listan över kända sidor. Svaret hämtas först och lämnas alltid
+ * skicka in listan över kända sidor. Med GSE_NYCKEL skickas samma besök
+ * också till tjänsten. Svaret hämtas först och lämnas alltid
  * oförändrat; skrivningen läggs på waitUntil.
  */
 export function skapaMiddleware(kanda) {
@@ -242,6 +283,13 @@ export function skapaMiddleware(kanda) {
       if (db && sajt) {
         const rakning = vadRaknas(context.request, kanda);
         if (rakning) context.waitUntil(skriv(db, sajt, rakning));
+      }
+      // Sajtnyckeln till tjänsten (spec 006) är en hemlig Pages-variabel.
+      // Saknas den skickas ingenting.
+      const nyckel = context.env?.GSE_NYCKEL;
+      if (nyckel) {
+        const rakning = vadRaknas(context.request, kanda);
+        if (rakning) context.waitUntil(skickaTillTjansten(nyckel, radTillTjansten(context.request, rakning)));
       }
     } catch (err) {
       console.error("botlogg:", err?.message ?? err);
