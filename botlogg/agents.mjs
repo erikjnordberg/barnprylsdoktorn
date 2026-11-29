@@ -1,4 +1,4 @@
-// Kopia av erikjnordberg/getseeneverywhere paket/botlogg/agents.mjs, 2026-11-29. Ändra där och kopiera hit, aldrig tvärtom.
+// Kopia av erikjnordberg/getseeneverywhere paket/botlogg/agents.mjs, 2026-11-29 (spec 008). Ändra där och kopiera hit, aldrig tvärtom.
 /**
  * Botloggen för statiska sajter på Cloudflare Pages (spec 005). Vilka
  * AI-tjänster som hämtar sidorna, och hur många besök som kommer via en länk
@@ -48,7 +48,8 @@ export const AGENT_KATEGORIER = ["anvandare", "ai-sok", "traning", "sokmotor", "
  * id, då bryts serien. Kategorierna betyder samma sak som i Räntefacit:
  * anvandare hämtar sidan för att en människa frågat något, ai-sok bygger ett
  * AI-sökindex, traning samlar text till modeller, sokmotor är vanliga
- * sökmotorer som jämförelse.
+ * sökmotorer som jämförelse. annan-bot är kända botar som inte hör till
+ * någon av de andra, till exempel SEO-verktyg.
  */
 export const AGENTER = [
   { id: "ChatGPT-User", monster: /ChatGPT-User/i, kategori: "anvandare" },
@@ -75,7 +76,17 @@ export const AGENTER = [
   { id: "Googlebot", monster: /Googlebot/i, kategori: "sokmotor" },
   { id: "Bingbot", monster: /bingbot/i, kategori: "sokmotor" },
   { id: "Applebot", monster: /Applebot/i, kategori: "sokmotor" },
+
+  // Spec 008: finns inte i Räntefacits lista. Står sist så att inget av
+  // namnen ovan matchar annorlunda än i Räntefacit.
+  { id: "DuckDuckBot", monster: /DuckDuckBot/i, kategori: "sokmotor" },
+  { id: "ExaSearchBot", monster: /ExaSearchBot/i, kategori: "ai-sok" },
+  { id: "AhrefsBot", monster: /AhrefsBot/i, kategori: "annan-bot" },
+  { id: "SemrushBot", monster: /SemrushBot/i, kategori: "annan-bot" },
 ];
+
+/** Agenterna från spec 008, som bara finns här och inte i Räntefacit. */
+export const UTOVER_RANTEFACIT = ["DuckDuckBot", "ExaSearchBot", "AhrefsBot", "SemrushBot"];
 
 /** Etiketten för allt som ser ut som en bot men inte står i listan. */
 export const ANNAN_AGENT = "annan";
