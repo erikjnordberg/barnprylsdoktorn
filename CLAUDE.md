@@ -713,28 +713,25 @@ förbjudet hos Babyland och Stor&Liten.
    **Trafiken, hämtad från Cloudflare Web Analytics av måndagsjobbet:**
 
    <!-- TRAFIK:START -->
-   *Hämtad automatiskt 2026-11-30 av `scripts/hamta-statistik.js` från Cloudflare
+   *Hämtad automatiskt 2026-12-07 av `scripts/hamta-statistik.js` från Cloudflare
    Web Analytics, botar bortfiltrerade.
    Skriv inte i blocket för hand — det skrivs över varje måndag.*
 
    | | 7 dagar | 30 dagar |
    |---|---|---|
-   | Besök | 10 | 30 |
-   | Sidvisningar | 11 | 30 |
-   | **Samtliga `/guider/`-sidor, besök** | **5** | **0** |
+   | Besök | 11 | 50 |
+   | Sidvisningar | 11 | 50 |
+   | **Samtliga `/guider/`-sidor, besök** | **4** | **0** |
 
-   Mest besökta sökvägar, 30 dagar (2026-10-31–2026-11-30):
+   Mest besökta sökvägar, 30 dagar (2026-11-07–2026-12-07):
 
    | Sökväg | Besök 7 d | Besök 30 d |
    |---|---|---|
-   | `/` | 2 | 30 |
-   | `/guider/montera-bilbarnstol-steg-for-steg/` | 2 | 0 |
-   | `/guider/isofix-eller-balte/` | 1 | 0 |
-   | `/integritetspolicy/` | 1 | 0 |
-   | `/guider/` | 1 | 0 |
-   | `/guider/efterfoljare-samma-stol/` | 1 | 0 |
-   | `/guider/babyskydd-for-nyfodda/` | 1 | 0 |
-   | `/plustestade-bilbarnstolar/` | 1 | 0 |
+   | `/` | 3 | 30 |
+   | `/plustestade-bilbarnstolar/` | 4 | 20 |
+   | `/guider/baltesstol-eller-balteskudde/` | 2 | 0 |
+   | `/guider/montera-bilbarnstol-steg-for-steg/` | 1 | 0 |
+   | `/guider/bilbarnstol-i-taxi/` | 1 | 0 |
    <!-- TRAFIK:END -->
 
    Referrers och länder ingår inte i blocket — de läses i Cloudflare Web Analytics.
