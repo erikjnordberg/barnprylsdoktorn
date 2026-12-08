@@ -571,7 +571,7 @@ förbjudet hos Babyland och Stor&Liten.
 
 ## Nästa steg i projektet
 
-1. **Affiliate — sex godkända program.** Kanalen Barnprylsdoktorn hos Adtraction
+1. **Affiliate — fyra aktiva program i `ADTRACTION_PROGRAM`.** Kanalen Barnprylsdoktorn hos Adtraction
    (ID 2100860918) är godkänd sedan 2026-08-10, och nio ansökningar skickades samma dag.
    Godkända: **Babysam (8 %)** sedan 2026-08-10, **Babyland (4 %)** och **Stor&Liten (4 %)**
    sedan 2026-08-12, **Baby V (7 %)** sedan 2026-08-13, **Bonti (5 %)** och
@@ -579,7 +579,7 @@ förbjudet hos Babyland och Stor&Liten.
    kontroll denna dag). **Jollyroom nekade 2026-08-13**
    med motiveringen att kanalens innehåll inte matchar annonsörens produkter eller
    marknadsföringsmål — de omprövar på förfrågan till `support@adtraction.com`.
-   Alla sex spårlänkarna ligger i `ADTRACTION_PROGRAM` i `eleventy.config.js`. Baby V
+   Spårlänkarna ligger i `ADTRACTION_PROGRAM` i `eleventy.config.js`. Baby V
    spårar via `go.adt231.net`, Bonti via `in.bonti.se`, Köpbarnvagn via `to.kopbarnvagn.se`
    — ännu fler egna spårdomäner, bygg aldrig en länk av ett ID.
    **Alla live-länkar går mot Babysam, och gör det igen sedan 2026-08-27** — se punkt 2
@@ -587,8 +587,7 @@ förbjudet hos Babyland och Stor&Liten.
    2026-08-17 och 2026-08-27. Jämförelsen
    2026-08-12 ligger i `research/handlarjamforelse-2026-08-12.md`: Babysam är billigare
    eller likvärdig på varje överlappande produkt och betalar dubbla provisionen. Babyland
-   och Stor&Liten ligger inne som reserv om Babysam tar slut i lager, och Babyland täcker
-   dessutom cykelsits inför en eventuell breddning. Nästa gång ett program godkänns —
+   och Stor&Liten var reserv, men båda har avslutat samarbetet (se nedan). Nästa gång ett program godkänns —
    följ checklistan sist i den filen innan någon länk flyttas.
    **Bonti och Köpbarnvagn kontrollerade 2026-09-20 mot checklistan — inga länkar flyttade.**
    Bonti har ett brett och relevant sortiment (Cybex, Thule, Maxi-Cosi, Nuna, BeSafe
@@ -605,7 +604,7 @@ förbjudet hos Babyland och Stor&Liten.
    barnvagn diskuteras (se steg 5), annars ingen uppföljning.
    **Axkid SE (5 %) godkänd 2026-11-06**, ingen spårlänk inlagd än. **Babyland och
    Stor&Liten avslutade samarbetet 2026-11-21** (Adtraction-notiser i Gmail). Ingen
-   live-länk går dit, men båda står kvar i `ADTRACTION_PROGRAM` och ska strykas där.
+   live-länk gick dit, och båda är strukna ur `ADTRACTION_PROGRAM` 2026-12-08.
    Fortfarande Waiting: Emmaljunga (10 %). Hos Awin står Babyshop SE,
    Lekmer SE och Kids Concept SE som Pending; Babyshop och Lekmer har historiskt 100 %
    approval rate, gemensam programkontakt för de två första är `affiliate@babyshop.se`.
