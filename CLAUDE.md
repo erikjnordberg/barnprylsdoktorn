@@ -715,6 +715,12 @@ förbjudet hos Babyland och Stor&Liten.
    en sajt utan externa länkar. Felsök det inte igen. Eftersom de aldrig genomsökts gäller
    inte regeln mot omindexering ovan. En manuell indexeringsbegäran för de tre är
    tillåten, och görs för hand i Search Console.
+   **Gjort 2026-12-08:** indexering begärd för alla tre, via Claude in Chrome i Eriks
+   inloggade Chrome. Search Console går alltså att styra den vägen, till skillnad från GA.
+   **Bing Webmaster Tools finns sedan augusti** (inloggning med Google), sitemapen läst
+   senast 2026-12-03, 24 URL:er. Bing gav 8 klick och 243 visningar på tre månader, alltså
+   mer än Google. **Cloudflare Crawler Hints är på**, så Bing och andra IndexNow-motorer
+   får besked när en sida ändras. Inget av de två behöver göras igen.
    Svagast internt länkade är `bilbarnstol-i-taxi`, `bilbarnstol-flyg-och-hyrbil`,
    `basta-bilbarnstolen` och `montera-bilbarnstol-steg-for-steg`. Kanalen hos Adtraction
    anger 30 unika besökare i månaden — uppdatera den siffran när den stiger, det är enda
