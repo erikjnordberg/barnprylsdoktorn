@@ -334,3 +334,44 @@ utan vidare kontroll. Kvar att göra: hitta rätt regional adress för de fyra, 
 tio nya (nio uppföljningar + Skaraborg) som ska skickas, skicka dem, och fortsätt sedan med
 tier 4 (Husbil.se, Husbilsemester, Leva med husbil, Husbilsresor & äventyr — fyra kvar,
 Husvagn & Camping redan kontaktad).
+
+## Avstämning och avslut — 2026-12-08
+
+### Utfallet, ur Gmail 2026-12-08
+
+Kontrollerat mot Eriks inkorg (skickat, inkorg, utkast, studsar). Erik bekräftade samma dag
+att ingen annan outreach gjorts utanför den här inkorgen.
+
+| Prospekt | Skickat | Uppföljning | Svar | Länk |
+|---|---|---|---|---|
+| My Baby Torslanda | 2026-08-19 | Utkast, aldrig skickad | — | Nej |
+| Babyringen | 2026-08-19 | Utkast, aldrig skickad | — | Nej |
+| Kids1 | 2026-08-19 | Utkast, aldrig skickad | — | Nej |
+| Parently | 2026-08-19 | Utkast, aldrig skickad | Autosvar | Nej |
+| Husvagn & Camping | 2026-08-19 | Utkast, aldrig skickad | — | Nej |
+| Taxi 08 | 2026-08-20 | Utkast, aldrig skickad | — | Nej |
+| Taxitill | 2026-08-20 | Utkast, aldrig skickad | — | Nej |
+| Axkid Care | 2026-08-20 | — | **Svar 2026-08-28:** hänvisade till Wictor Öjersson (`wictor.ojersson@axkid.com`). Erik skrev till honom samma dag. Inget svar sedan. | Nej |
+| BeSafe / hyrabilstol.com | 2026-08-20 | Utkast, aldrig skickad | — | Nej |
+| NTF Skaraborg | 2026-08-27 | Inte aktuell än då | — | Nej |
+| Hygglo, Babyproffsen, Lekia | Aldrig skickade | — | — | — |
+
+**Tio mejl, ett riktigt svar, noll studsar, noll länkar.** Dashboarden visar noll hänvisande
+domäner 2026-12-08. Inget har skickats efter 2026-08-28.
+
+## Outreachen är avslutad — Eriks beslut 2026-12-08
+
+Erik vill inte fortsätta med länkoutreach. Listan ovan är ett arkiv, inte en att-göra-lista.
+Föreslå inte nya utskick, uppföljningar eller prospekt.
+
+De tolv oskickade utkasten (nio uppföljningar plus Hygglo, Babyproffsen och Lekia) ligger
+kvar i Gmail. Brevo-nyckeln för `info@barnprylsdoktorn.se` markerades inaktiv 2026-11-27
+och behöver inte återaktiveras för outreachens skull.
+
+Två saker som fortfarande står öppna och inte är outreach:
+
+- **Frågan till Wictor Öjersson på Axkid** om VTI-0041 omfattar Minikid 4 Pro och 4 Max är
+  en faktafråga, inte en länkpitch. Den är obesvarad sedan 2026-08-28. Den öppna punkten i
+  `CLAUDE.md` står kvar tills någon har svarat.
+- **Frågan till BeSafe** om Beyond och Beyond² är samma stol, skickad 2026-08-20, är också
+  obesvarad. Samma sak gäller där.

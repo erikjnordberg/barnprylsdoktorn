@@ -559,8 +559,9 @@ väljaren och Plustest-listan är byggda som de är. Skillnaden är att vi inte 
 
 Kanalerna vi använder:
 
-- **Mejl.** Kontakt med sajter, organisationer, handlare och redaktioner för länkar,
-  samarbeten och affiliateprogram. Det här är kanalen vi satsar på för räckvidd.
+- **Mejl.** Kontakt med handlare och affiliateprogram, och faktafrågor till tillverkare
+  och myndigheter. **Ingen länkoutreach** — Erik avslutade den 2026-12-08 och vill inte
+  fortsätta. Föreslå inte utskick till sajter eller redaktioner för att få länkar.
 - **Sajten själv.** Innehåll, verktyg och intern länkning.
 - **Sök.** Search Console, indexering, sökordsluckor.
 
@@ -602,7 +603,10 @@ förbjudet hos Babyland och Stor&Liten.
    brand-sidan, noll träffar på "bilbarnstol") — namnet stämmer, de säljer barnvagnar, inte
    bilbarnstolar. Irrelevant för nischen i dag. Kan bli aktuellt när breddningen mot
    barnvagn diskuteras (se steg 5), annars ingen uppföljning.
-   Fortfarande Waiting: Axkid (5 %) och Emmaljunga (10 %). Hos Awin står Babyshop SE,
+   **Axkid SE (5 %) godkänd 2026-11-06**, ingen spårlänk inlagd än. **Babyland och
+   Stor&Liten avslutade samarbetet 2026-11-21** (Adtraction-notiser i Gmail). Ingen
+   live-länk går dit, men båda står kvar i `ADTRACTION_PROGRAM` och ska strykas där.
+   Fortfarande Waiting: Emmaljunga (10 %). Hos Awin står Babyshop SE,
    Lekmer SE och Kids Concept SE som Pending; Babyshop och Lekmer har historiskt 100 %
    approval rate, gemensam programkontakt för de två första är `affiliate@babyshop.se`.
    Kvar att söka när det finns anledning: Safekid, Kid's Concept.
@@ -765,13 +769,12 @@ förbjudet hos Babyland och Stor&Liten.
    visar mycket rött på INP; med det här underlaget är siffran dock brus och ska inte
    åtgärdas ännu.
 
-   **Länkoutreach startad 2026-08-18.** Prospektlistan ligger i
-   `research/lankprospekt-2026-08-18.md`: cirka trettiofem namngivna prospekt i fem tiers —
-   uthyrare av bilbarnstolar, NTF:s länsförbund, taxibolag med barnstolssida, husbils- och
-   campingsajter, samt försäkring och bilkunskap — plus tre mejlmallar och en
-   uppföljningsmall. Pitchen är `/plustestade-bilbarnstolar/`, sekundärt väljaren, aldrig
-   "läs min artikel". Takt: tio mejl i veckan, en uppföljning per prospekt. Nya länkar syns
-   först under referrers i Cloudflare Web Analytics.
+   **Länkoutreach avslutad 2026-12-08, Eriks beslut.** Den startade 2026-08-18 och
+   stannade efter tio mejl (19–27 augusti): ett riktigt svar, noll studsar, noll länkar,
+   och inga uppföljningar skickade. Erik vill inte fortsätta med outreach. Föreslå den
+   inte igen. Logg och utfall ligger arkiverade i `research/lankprospekt-2026-08-18.md`.
+   Bedömningen ovan att externa länkar avgör takten står kvar som analys. Det som återstår
+   för att flytta nålen är alltså sajten själv och sök, se Kanaler.
 5. **Fler artiklar — skriv efter kalendern, inte efter listan.** Och skriv färre: så länge
    sajten saknar externa länkar är artikel nummer sjutton inte det som flyttar nålen.
    `i-size-vs-vikt` utökades 2026-08-18 från 618 till cirka 1 140 ord med avsnitt om att
@@ -792,6 +795,15 @@ förbjudet hos Babyland och Stor&Liten.
    Fråga Erik innan du börjar på nästa. Diskuterad breddning: cykelbarnstol, cykelkärra
    och barncykelhjälm först, barnvagn därefter — men de är vårsäsong, så de hör hemma i
    januari–februari, inte nu.
+   **Bedömt 2026-12-08: inget nytt innehåll påbörjas i december.** Antagandet om fyra till
+   åtta veckors indexering höll inte: `bilbarnstol-pa-rea` publicerades 17 augusti och var
+   fortfarande inte indexerad vid Black Friday, och fjorton guider står som "Genomsökt –
+   inte indexerad". En ny sida hamnar i samma kö, så säsongsräkningen är inte det som
+   avgör förrän sajten har länkar. Cykelguiderna skrivs i
+   januari enligt `research/cykel-plan-2026-08-19.md`, men stäm först av affiliateläget:
+   planen räknade med Babyland för cykelsits, och det samarbetet är avslutat. Reglerna i
+   andra länder ligger kvar i mars–april. Den guiden är också den mest länkbara av de
+   planerade, eftersom uthyrare och resesajter kan använda den.
 6. **Google Analytics.** **Åtgärdat 2026-08-23, av Erik själv i gränssnittet:**
    datalagring höjd från två till fjorton månader, och Search Console länkad till
    egendomen. **GA:s gränssnitt går inte att styra med webbläsarautomation** — appen
