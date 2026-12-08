@@ -330,7 +330,14 @@ in i löptexten: `basta-bilbarnstolen`, `bakatvand-bilbarnstol-vilken-ska-jag-ko
 och `bilbarnstol-pa-rea`.
 
 Guiderna på `/guider/` och i "Mer att läsa" på startsidan sorteras fallande efter besök,
-via filtret `sorteraEfterBesok`. Siffrorna kommer från `src/_data/popularitet.json`, som
+via filtret `sorteraEfterBesok`. **"Mer att läsa" listar alla guider som inte redan länkas
+högre upp på startsidan** — de fem första med ingress, resten bara rubrik. Startsidan är
+den sida Google genomsöker oftast, så varje guide ska nås med ett klick därifrån. Ändras
+korten eller inledningens länk ska listan `utvalda` i `index.md` ändras i takt.
+`sitemap.njk` skriver `lastmod` **bara för sidor med `date` eller `uppdaterad` i
+frontmatter.** Tidigare fick övriga sidor byggdatumet, så sitemapen påstod vid varje
+deploy att sex sidor ändrats samma dag — det lär Google att strunta i `lastmod` för hela
+sajten. Hellre inget datum än ett falskt. Siffrorna kommer från `src/_data/popularitet.json`, som
 uppdateras automatiskt varje måndag 05:00 UTC av `.github/workflows/statistik.yml` — jobbet
 kör `scripts/hamta-statistik.js` mot Cloudflare Web Analytics och committar bara det som
 ändrats. **Filen räknar besök, inte sidvisningar** — samma mått som trafikblocket och som

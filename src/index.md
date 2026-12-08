@@ -43,16 +43,21 @@ Den här sajten är vad jag önskar hade funnits då.
 
 ## Mer att läsa
 
-{%- set utvalda = ["/guider/babyskydd-for-nyfodda/", "/guider/bakatvand-bilbarnstol-vilken-ska-jag-kopa/", "/guider/i-size-vs-vikt/"] %}
+{#- Guiderna som redan länkas ovanför (inledningen och de tre korten) visas inte igen.
+    Alla andra listas här: startsidan är den sida Google besöker oftast, så varje guide
+    ska vara ett klick därifrån. De fem första får ingress, resten bara rubrik. #}
+{%- set utvalda = ["/guider/basta-bilbarnstolen/", "/guider/babyskydd-for-nyfodda/", "/guider/bakatvand-bilbarnstol-vilken-ska-jag-kopa/", "/guider/baltesstol-eller-balteskudde/"] %}
 {%- set visade = 0 %}
 
 <ul class="artikellista">
 {%- for artikel in collections.artiklar | reverse | sorteraEfterBesok %}
-{%- if artikel.url not in utvalda and visade < 5 %}
+{%- if artikel.url not in utvalda %}
 {%- set visade = visade + 1 %}
   <li>
     <h3><a href="{{ artikel.url }}">{{ artikel.data.title | typo }}</a></h3>
+{%- if visade <= 5 %}
     <p>{{ artikel.data.ingress | typo }}</p>
+{%- endif %}
   </li>
 {%- endif %}
 {%- endfor %}

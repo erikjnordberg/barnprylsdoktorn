@@ -7,7 +7,10 @@ eleventyExcludeFromCollections: true
 {%- for sida in collections.all %}
   <url>
     <loc>{{ site.url }}{{ sida.url }}</loc>
-    <lastmod>{{ (sida.data.uppdaterad or sida.date) | htmlDateString }}</lastmod>
+{%- set andrad = sida.data.uppdaterad or sida.data.date %}
+{%- if andrad %}
+    <lastmod>{{ andrad | htmlDateString }}</lastmod>
+{%- endif %}
   </url>
 {%- endfor %}
 </urlset>
