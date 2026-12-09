@@ -493,6 +493,9 @@ Detaljer som är lätta att gå på:
 - Search Console returnerar `verdict: NEUTRAL` för tre olika saker — genomsökt men inte
   indexerad, upptäckt men inte genomsökt, och okänd för Google. **Läs `coverageState`,
   aldrig `verdict`.**
+- Search Console sorterar sökanalysens rader på klick och sedan **alfabetiskt**. Med nästan
+  inga klick gav en låg `rowLimit` de alfabetiskt första frågorna, inte de största. Därför
+  hämtas upp till 1000 rader och sorteras på visningar i scriptet (åtgärdat 2026-12-09).
 - URL-granskningen tar ett par sekunder per adress. Steget tar tre till fyra minuter.
 - `clamp()` i CSS kräver mellanslag runt `+`. Utan dem är hela deklarationen ogiltig och
   rubrikerna faller tyst tillbaka på 16 px.

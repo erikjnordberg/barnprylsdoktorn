@@ -105,8 +105,8 @@ async function hamtaGsc(auth) {
   const [perDag, forra, fragor, sidor, lander] = await Promise.all([
     gscFraga(auth, start, slut, ["date"], 60),
     gscFraga(auth, fStart, fSlut, ["date"], 60),
-    gscFraga(auth, start, slut, ["query"], 30),
-    gscFraga(auth, start, slut, ["page"], 30),
+    gscFraga(auth, start, slut, ["query"], 1000),
+    gscFraga(auth, start, slut, ["page"], 1000),
     gscFraga(auth, start, slut, ["country"], 5),
   ]);
 
@@ -118,14 +118,19 @@ async function hamtaGsc(auth) {
     position: r.position,
   });
 
+  // Search Console sorterar på klick och sedan alfabetiskt. Med nästan inga klick blev
+  // "toppfrågorna" därför de alfabetiskt första. Hämta alla rader och sortera på visningar.
+  const efterVisningar = (rader) =>
+    [...rader].sort((a, b) => b.impressions - a.impressions || b.clicks - a.clicks).slice(0, 50);
+
   return {
     tillganglig: true,
     period: { start, slut },
     totalt: summera(perDag),
     foregaende: summera(forra),
     perDag: perDag.map((r) => ({ datum: r.keys[0], klick: r.clicks, visningar: r.impressions, position: r.position })),
-    toppfragor: fragor.map((r) => rad(r, "fraga")),
-    toppsidor: sidor.map((r) => rad(r, "url")),
+    toppfragor: efterVisningar(fragor).map((r) => rad(r, "fraga")),
+    toppsidor: efterVisningar(sidor).map((r) => rad(r, "url")),
     lander: lander.map((r) => rad(r, "land")),
   };
 }
