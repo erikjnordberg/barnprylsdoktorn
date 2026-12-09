@@ -145,6 +145,8 @@ data/                      dashboardens data och färdiga sida. Ligger utanför 
 .github/workflows/statistik.yml   schemalägger scriptet varje måndag
 .github/workflows/dashboard.yml   nattjobbet bakom dashboarden, 03:30 UTC
 research/                  underlag och granskningar — ingår inte i bygget
+utkast/                    opublicerade guider, färdiga att flytta till src/artiklar/.
+                           Ligger utanför src/ med flit, så att bygget aldrig tar med dem.
 copy-granskning.md         senaste copygranskningen, i roten
 eleventy.config.js         filter: version, datum, typo, htmlDateString, isoDate, rssDate,
                            sorteraEfterBesok, listaSvenska, aktivaHandlare
@@ -821,7 +823,13 @@ förbjudet hos Babyland och Stor&Liten.
    avgör förrän sajten har länkar. Cykelguiderna skrivs i
    januari enligt `research/cykel-plan-2026-08-19.md`, men stäm först av affiliateläget:
    planen räknade med Babyland för cykelsits, och det samarbetet är avslutat. Reglerna i
-   andra länder ligger kvar i mars–april. Den guiden är också den mest länkbara av de
+   andra länder ligger kvar i mars–april.
+   **Utkast till tre cykelguider klara 2026-12-09** i `utkast/`, på egen vinkel var:
+   cykelsits (klasserna A15/A22/C15 och hur länge 15 kg räcker), cykelhjälm (grönt
+   spänne, två av nio i Folksams test 2025) och cykelkärra/lådcykel (hjälmlagen gäller
+   tvåhjulig cykel, kärran räknas som del av cykeln). Faktakoll och publiceringssteg i
+   `research/faktakoll-cykelguider-2026-12-09.md`. Publiceras tidigast i januari, efter
+   indexeringsavläsningen 22 december och Eriks granskning. Den guiden är också den mest länkbara av de
    planerade, eftersom uthyrare och resesajter kan använda den.
 6. **Google Analytics.** **Åtgärdat 2026-08-23, av Erik själv i gränssnittet:**
    datalagring höjd från två till fjorton månader, och Search Console länkad till
