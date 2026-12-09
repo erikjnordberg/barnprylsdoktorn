@@ -377,13 +377,17 @@ till 2026-08-19 ur en avstämning mot VTI: plustestlistan räknar upp efterfölj
 rad som originalet (`BeSafe Stretch, Stretch 2` under VTI-0040), medan Folksams betyg sitter
 på exakt den modell som testades. `bilbarnstol-pa-rea` sammanfattar det i tre meningar och
 länkar vidare — låt inte rea-guiden växa tillbaka in i ämnet.
-**Öppen punkt, kontrollerad mot källorna 2026-08-21:** VTI-0041 säger ordagrant
-`Axkid Minikid 3, Minikid 4`. Varken **Pro** eller **Max** står utskrivet. Folksams rad
-heter ordagrant `Axkid Minikid 3/Minikid 4/Minikid 4 Max`, pris 4 995–6 499 kr, PlusTest
-"Ja, 125 cm", testår 2023 — alltså är **Max belagd, Pro inte**. Babysam marknadsför ändå
-Minikid 4 Pro som "PLUS Test-godkänd" och säljer den för 3 795 kr, under Folksams
-prisintervall för de testade varianterna. Skriv aldrig ut betyg eller plustest för Pro. Guiden säger därför att man ska fråga efter numret — påstå aldrig något
-starkare utan att först ha frågat Axkid eller VTI.
+**Minikid 4 Pro och Beyond² — utrett ur publika källor 2026-12-08**, se
+`research/faktakoll-efterfoljare-2026-12-08.md`. Mejlen till tillverkarna fick aldrig svar.
+- **Minikid 4 Pro:** VTI-0041 säger fortfarande ordagrant `Axkid Minikid 3, Minikid 4`.
+  Axkid skriver själva (pressmeddelande 2025-03-05 och produktsidan) att Pro och Max klarat
+  plustestet till 125 cm. Plustest för Pro får alltså skrivas ut **attribuerat till Axkid**,
+  aldrig som VTI:s ord. Folksams rad heter `Axkid Minikid 3/Minikid 4/Minikid 4 Max` —
+  **skriv aldrig ut Folksam-betyg för Pro.**
+- **Beyond²** är inte samma stol som Beyond: BeSafe kallar den nyhet med omgjord insida och
+  Dynamic Force Absorber, samma gränser (61–125 cm, 22 kg). Originalet finns hos BeSafe
+  bara för uthyrning. Plustestet (VTI-0045) gäller båda, Folksams Bra val bara Beyond.
+  Frågan är stängd.
 
 En avgränsning som är lätt att bryta mot: **`bilbarnstol-plats-i-bilen` äger platsfrågan.**
 `montera-bilbarnstol-steg-for-steg` handlar om handgreppen och sammanfattar bara platsvalet
@@ -653,7 +657,7 @@ förbjudet hos Babyland och Stor&Liten.
    - **BeSafe Beyond får ingen länk.** Ingen av de tre handlarna säljer originalet, bara
      efterföljaren Beyond², som inte är den stol Folksam testade 2025. Att länka dit vore
      att tillskriva en annan produkt ett testresultat den inte har. Öppnas om ett program
-     med den faktiska Beyond godkänns, eller om Beyond² visar sig vara samma stol.
+     med den faktiska Beyond godkänns. Att Beyond² är en annan stol är utrett 2026-12-08.
    - **Placering 4 och 5 (åkpåse utanpå selen) är blockerade.** Babysams bilstolsåkpåsar
      är alla av typen barnet ligger *i*, alltså med ett lager mellan sele och kropp —
      precis det guiderna varnar för. Babylands och Stor&Litens åkpåsar är

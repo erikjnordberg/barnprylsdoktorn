@@ -3,6 +3,7 @@ title: Stretch 2, Beyond 2, Minikid 4 — är efterföljaren samma stol?
 ingress: Butiken skriver "Plustestad" på den nya versionen. Testresultatet du läste om gällde den gamla. Här är skillnaden, och hur du kollar själv.
 beskrivning: En efterföljare med tvåa i namnet ärver inte automatiskt föregångarens testresultat. Så skiljer sig VTI:s plustest från Folksams betyg — och så kontrollerar du vilken modell som faktiskt är testad.
 date: 2026-08-19
+uppdaterad: 2026-12-09
 lasharnast: ["bakatvand-bilbarnstol-vilken-ska-jag-kopa", "basta-bilbarnstolen"]
 annonslankar: ["Babysam"]
 ---
@@ -56,11 +57,11 @@ Det är den vanligaste tysta felaktigheten i hela nischen, och den görs sällan
 
 **BeSafe Stretch och Stretch 2.** Originalet fick betyg 4 av Folksam 2023. Det är i praktiken slutsålt — hos Baby V står Stretch som slut i lager och Stretch 2 som lagervara, och Babyland har markerat Stretch som utgången. Stretch 2 är plustestad enligt VTI-0040. Den har inget Folksam-betyg. Båda sakerna är sanna samtidigt.
 
-**BeSafe Beyond och Beyond 2.** Beyond fick betyg 3 och Bra val i Folksams test 2025. Det är Beyond 2 som säljs i handeln i dag. Beyond 2 är plustestad enligt VTI-0045 — men Bra val-märkningen tillhör Beyond. Det är därför den här sajten inte länkar till Beyond 2 från texten om Folksams test: det vore att tillskriva en produkt ett resultat den inte har.
+**BeSafe Beyond och Beyond 2.** Beyond fick betyg 3 och Bra val i Folksams test 2025. Det är Beyond 2 som säljs i handeln i dag. Beyond 2 är plustestad enligt VTI-0045 — men Bra val-märkningen tillhör Beyond. BeSafe beskriver Beyond 2 som en nyhet med omgjord insida och ny stötdämpning. Gränserna är desamma, men det är en vidareutvecklad stol. Det är därför den här sajten inte länkar till Beyond 2 från texten om Folksams test: det vore att tillskriva en produkt ett resultat den inte har.
 
-**Axkid Minikid 4, Pro och Max.** Här är det knivigare. VTI-0041 säger `Axkid Minikid 3, Minikid 4`. Varken Pro eller Max står utskrivet. Folksam listar å sin sida `Minikid 3/4/4 Max` som plustestad, vilket täcker Max. För **Pro** har jag inte hittat något belägg hos VTI under det namnet — och den marknadsförs ändå som plustestad i handeln.
+**Axkid Minikid 4, Pro och Max.** Här är det knivigare. VTI-0041 säger `Axkid Minikid 3, Minikid 4`. Varken Pro eller Max står utskrivet. Axkid skriver däremot själva att både Pro och Max har klarat plustestet, upp till 125 cm. Pro är en enklare variant av Max, med färre lutningslägen. Plustestet för Pro har alltså tillverkarens ord bakom sig, men inte VTI:s.
 
-Det kan mycket väl vara så att Pro är samma godkända stol med en annan utrustningsnivå. Men det är inget jag kan slå fast, och därför gör jag det inte. **Fråga butiken eller Axkid vilket plustestnummer som gäller för just Pro innan du utgår från att det gör det.** Ett godkännande som ingen kan hänvisa till ett nummer är inget godkännande.
+Folksams betyg är en annan sak. Folksam listar `Minikid 3/4/4 Max` med betyg 4. **Pro finns inte med**, så betyget gäller inte den, hur lik den än är.
 
 ## Så kollar du själv, på trettio sekunder
 
@@ -88,4 +89,6 @@ Ska du köpa begagnat gäller ytterligare några kontroller — [dem har jag sam
 - [VTI — Plus Tested models](https://www.vti.se/en/services/laboratory-and-testing/crash-safety-testing/child-restraint-systems/the-plus-test/plus-tested-models) — hela listan med plustestnummer, avläst 2026-08-19
 - [VTI — The Plus Test](https://www.vti.se/en/services/laboratory-and-testing/crash-safety-testing/child-restraint-systems/the-plus-test) — provets utförande och 56 km/h
 - [Folksam — Folksam testar bilbarnstolar](https://www.folksam.se/tester-och-goda-rad/vara-tester/bilbarnstolar) — betyg, testår och Bra val
+- [Axkid — Minikid 4 Max och Minikid 4 Pro](https://www.mynewsdesk.com/axkid/pressreleases/axkid-introduces-minikid-4-max-and-minikid-4-pro-tested-beyond-standards-3373488) — tillverkarens uppgift om plustestet, 2025-03-05
+- [BeSafe — Beyond²](https://www.besafe.com/sv/bilstolar/bilbarnstolar/besafe-beyond-2/) — teknisk information, avläst 2026-12-08
 - [NTF — Köpråd och godkännanden](https://ntf.se/konsumentupplysning/barn-i-bil/koprad-och-godkannanden/)
