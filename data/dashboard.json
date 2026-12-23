@@ -1,5 +1,5 @@
 {
-  "hamtad": "2026-12-22T10:39:15.576Z",
+  "hamtad": "2026-12-23T10:41:14.907Z",
   "fel": [],
   "agenter": {
     "tillganglig": true,
@@ -27,15 +27,15 @@
       {
         "kategori": "ai-sok",
         "etikett": "AI-sökindex",
-        "n": 340,
+        "n": 351,
         "agenter": [
           {
             "agent": "OAI-SearchBot",
-            "n": 261
+            "n": 267
           },
           {
             "agent": "Claude-SearchBot",
-            "n": 44
+            "n": 49
           },
           {
             "agent": "Meta-WebIndexer",
@@ -61,19 +61,19 @@
       {
         "kategori": "sokmotor",
         "etikett": "Sökmotor",
-        "n": 212,
+        "n": 217,
         "agenter": [
           {
             "agent": "Googlebot",
-            "n": 77
+            "n": 78
           },
           {
             "agent": "Bingbot",
-            "n": 73
+            "n": 75
           },
           {
             "agent": "DuckDuckBot",
-            "n": 35
+            "n": 37
           },
           {
             "agent": "Applebot",
@@ -84,11 +84,11 @@
       {
         "kategori": "annan-bot",
         "etikett": "Annan bot",
-        "n": 960,
+        "n": 980,
         "agenter": [
           {
             "agent": "annan",
-            "n": 836
+            "n": 856
           },
           {
             "agent": "AhrefsBot",
@@ -147,10 +147,10 @@
         "vecka": "2026-51",
         "fran": "2026-12-21",
         "per": {
-          "ai-sok": 7,
-          "annan-bot": 210,
+          "ai-sok": 18,
+          "annan-bot": 230,
           "anvandare": 1,
-          "sokmotor": 5,
+          "sokmotor": 10,
           "traning": 1
         }
       }
@@ -158,15 +158,15 @@
     "toppsidor": [
       {
         "sokvag": "/robots.txt",
-        "n": 152
+        "n": 159
       },
       {
         "sokvag": "/plustestade-bilbarnstolar/",
-        "n": 125
+        "n": 126
       },
       {
         "sokvag": "/",
-        "n": 73
+        "n": 76
       },
       {
         "sokvag": "[annan]",
@@ -174,11 +174,11 @@
       },
       {
         "sokvag": "/sitemap.xml",
-        "n": 37
+        "n": 40
       },
       {
         "sokvag": "/guider/bakatvand-bilbarnstol-vilken-ska-jag-kopa/",
-        "n": 28
+        "n": 29
       },
       {
         "sokvag": "/guider/babyskydd-for-nyfodda/",
@@ -211,126 +211,126 @@
       {
         "url": "https://barnprylsdoktorn.se/guider/babyskydd-for-nyfodda/",
         "status": 200,
-        "ms": 155
+        "ms": 88
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/bakatvand-bilbarnstol-vilken-ska-jag-kopa/",
         "status": 200,
-        "ms": 146
+        "ms": 131
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/baltesstol-eller-balteskudde/",
         "status": 200,
-        "ms": 115
+        "ms": 132
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/i-size-vs-vikt/",
         "status": 200,
-        "ms": 110
+        "ms": 108
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/isofix-eller-balte/",
         "status": 200,
-        "ms": 121
+        "ms": 92
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/basta-bilbarnstolen/",
         "status": 200,
-        "ms": 97
+        "ms": 96
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/begagnad-bilbarnstol/",
         "status": 200,
-        "ms": 116
+        "ms": 88
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/bilbarnstol-flyg-och-hyrbil/",
         "status": 200,
-        "ms": 112
+        "ms": 106
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/bilbarnstol-fram-och-airbag/",
         "status": 200,
-        "ms": 95
+        "ms": 119
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/bilbarnstol-i-taxi/",
         "status": 200,
-        "ms": 69
+        "ms": 121
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/vanliga-monteringsfel/",
         "status": 200,
-        "ms": 86
+        "ms": 121
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/bilbarnstol-plats-i-bilen/",
         "status": 200,
-        "ms": 90
+        "ms": 95
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/montera-bilbarnstol-steg-for-steg/",
         "status": 200,
-        "ms": 56
+        "ms": 106
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/nar-ar-barnet-klart-med-bilbarnstol/",
         "status": 200,
-        "ms": 110
+        "ms": 126
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/vinterklader-bilbarnstol/",
         "status": 200,
-        "ms": 59
+        "ms": 76
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/bilbarnstol-pa-rea/",
         "status": 200,
-        "ms": 88
+        "ms": 95
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/efterfoljare-samma-stol/",
         "status": 200,
-        "ms": 121
+        "ms": 97
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/",
         "status": 200,
-        "ms": 112
+        "ms": 108
       },
       {
         "url": "https://barnprylsdoktorn.se/",
         "status": 200,
-        "ms": 96
+        "ms": 95
       },
       {
         "url": "https://barnprylsdoktorn.se/integritetspolicy/",
         "status": 200,
-        "ms": 59
+        "ms": 63
       },
       {
         "url": "https://barnprylsdoktorn.se/om/",
         "status": 200,
-        "ms": 96
+        "ms": 83
       },
       {
         "url": "https://barnprylsdoktorn.se/plustestade-bilbarnstolar/",
         "status": 200,
-        "ms": 80
+        "ms": 103
       },
       {
         "url": "https://barnprylsdoktorn.se/sa-tjanar-sajten-pengar/",
         "status": 200,
-        "ms": 95
+        "ms": 78
       },
       {
         "url": "https://barnprylsdoktorn.se/vilken-bilbarnstol/",
         "status": 200,
-        "ms": 103
+        "ms": 105
       }
     ],
     "trasiga": [],
-    "snittsvar": 99
+    "snittsvar": 101
   },
   "innehall": {
     "guider": [
@@ -910,8 +910,8 @@
     "tillganglig": true,
     "botfiltrerat": true,
     "period": {
-      "start": "2026-11-24",
-      "slut": "2026-12-22"
+      "start": "2026-11-25",
+      "slut": "2026-12-23"
     },
     "besok28": 60,
     "sidvisningar28": 60,
@@ -944,28 +944,22 @@
   "gsc": {
     "tillganglig": true,
     "period": {
-      "start": "2026-11-24",
-      "slut": "2026-12-21"
+      "start": "2026-11-25",
+      "slut": "2026-12-22"
     },
     "totalt": {
       "klick": 1,
-      "visningar": 147,
-      "ctr": 0.006802721088435374,
-      "position": 39.93197278911565
+      "visningar": 152,
+      "ctr": 0.006578947368421052,
+      "position": 40.88157894736842
     },
     "foregaende": {
       "klick": 3,
-      "visningar": 149,
-      "ctr": 0.020134228187919462,
-      "position": 44.95973154362416
+      "visningar": 146,
+      "ctr": 0.02054794520547945,
+      "position": 45.54794520547945
     },
     "perDag": [
-      {
-        "datum": "2026-11-24",
-        "klick": 0,
-        "visningar": 2,
-        "position": 13.5
-      },
       {
         "datum": "2026-11-25",
         "klick": 0,
@@ -1127,6 +1121,12 @@
         "klick": 0,
         "visningar": 4,
         "position": 27.75
+      },
+      {
+        "datum": "2026-12-22",
+        "klick": 0,
+        "visningar": 7,
+        "position": 53
       }
     ],
     "toppfragor": [
@@ -1340,30 +1340,30 @@
         "klick": 0,
         "visningar": 102,
         "ctr": 0,
-        "position": 53.14705882352941
+        "position": 54.490196078431374
       },
       {
         "url": "https://barnprylsdoktorn.se/guider/efterfoljare-samma-stol/",
         "klick": 1,
-        "visningar": 33,
-        "ctr": 0.030303030303030304,
-        "position": 6.151515151515151
+        "visningar": 35,
+        "ctr": 0.02857142857142857,
+        "position": 6.314285714285714
       },
       {
         "url": "https://barnprylsdoktorn.se/",
         "klick": 0,
-        "visningar": 12,
+        "visningar": 15,
         "ctr": 0,
-        "position": 20.5
+        "position": 29
       }
     ],
     "lander": [
       {
         "land": "swe",
         "klick": 1,
-        "visningar": 143,
-        "ctr": 0.006993006993006993,
-        "position": 40.83916083916084
+        "visningar": 148,
+        "ctr": 0.006756756756756757,
+        "position": 41.78378378378378
       },
       {
         "land": "ala",
@@ -1555,7 +1555,7 @@
       {
         "url": "https://barnprylsdoktorn.se/integritetspolicy/",
         "verdict": "NEUTRAL",
-        "lage": "Webbadressen är okänd för Google",
+        "lage": "Upptäckt – inte indexerad för närvarande",
         "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
         "sistaCrawl": null,
         "upptackt": "PAGE_FETCH_STATE_UNSPECIFIED"
@@ -3232,6 +3232,19 @@
       "klick28": 1,
       "visningar28": 147,
       "position": 39.93197278911565,
+      "indexerade": 5,
+      "kontrollerade": 24,
+      "sessioner28": 10,
+      "guider": 17
+    },
+    {
+      "datum": "2026-12-23",
+      "hanvisandeDomaner": 0,
+      "besok28": 60,
+      "guideBesok28": 10,
+      "klick28": 1,
+      "visningar28": 152,
+      "position": 40.88157894736842,
       "indexerade": 5,
       "kontrollerade": 24,
       "sessioner28": 10,
